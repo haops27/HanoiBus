@@ -1,0 +1,45 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration (SDK path, etc.)
+local.properties
+
+# Android / Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.externalNativeBuild/
+.cxx/
+proguard/
+
+# Signing keys
+*.jks
+*.keystore
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Java / Kotlin
+*.class
+hs_err_pid*.log
+replay_pid*.log
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Project planning files (ignore all files in Plan/)
+Plan/
