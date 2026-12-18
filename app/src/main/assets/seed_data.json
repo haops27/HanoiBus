@@ -1,0 +1,405 @@
+{
+  "routes": [
+    {
+      "route_id": "route_32",
+      "code": "32",
+      "name": "Nhổn ↔ Giáp Bát",
+      "fare_vnd": 7000,
+      "operating_hours": "05:00 - 22:30",
+      "frequency_min": 10,
+      "status": "NORMAL"
+    },
+    {
+      "route_id": "route_29",
+      "code": "29",
+      "name": "Bến xe Giáp Bát ↔ Tân Lập",
+      "fare_vnd": 7000,
+      "operating_hours": "05:00 - 21:30",
+      "frequency_min": 15,
+      "status": "NORMAL"
+    },
+    {
+      "route_id": "route_21",
+      "code": "21",
+      "name": "Bến xe Giáp Bát ↔ Bến xe Yên Nghĩa",
+      "fare_vnd": 7000,
+      "operating_hours": "05:00 - 22:00",
+      "frequency_min": 10,
+      "status": "NORMAL"
+    },
+    {
+      "route_id": "route_57",
+      "code": "57",
+      "name": "Nam Thăng Long ↔ KCN Phú Nghĩa",
+      "fare_vnd": 7000,
+      "operating_hours": "05:00 - 21:00",
+      "frequency_min": 18,
+      "status": "DELAYED"
+    },
+    {
+      "route_id": "route_01",
+      "code": "01",
+      "name": "Bến xe Gia Lâm ↔ Bến xe Yên Nghĩa",
+      "fare_vnd": 7000,
+      "operating_hours": "05:00 - 22:00",
+      "frequency_min": 10,
+      "status": "NORMAL"
+    },
+    {
+      "route_id": "route_34",
+      "code": "34",
+      "name": "Bến xe Mỹ Đình ↔ TTHC Gia Lâm",
+      "fare_vnd": 7000,
+      "operating_hours": "05:00 - 22:00",
+      "frequency_min": 12,
+      "status": "NORMAL"
+    }
+  ],
+  "stops": [
+    { "stop_id": "stop_nhon", "name": "Nhổn", "address": "ĐH Công nghiệp Hà Nội, Quốc lộ 32, Bắc Từ Liêm", "lat": 21.0537, "lng": 105.7351 },
+    { "stop_id": "stop_cau_dien", "name": "Cầu Diễn", "address": "Đường Cầu Diễn, Nam Từ Liêm, Hà Nội", "lat": 21.0442, "lng": 105.7615 },
+    { "stop_id": "stop_my_dinh", "name": "Mỹ Đình", "address": "Bến xe Mỹ Đình, Đường Phạm Hùng, Nam Từ Liêm", "lat": 21.0285, "lng": 105.7783 },
+    { "stop_id": "stop_xuan_thuy", "name": "Xuân Thủy", "address": "144 Xuân Thủy, Cầu Giấy, Hà Nội", "lat": 21.0367, "lng": 105.7827 },
+    { "stop_id": "stop_cau_giay", "name": "Cầu Giấy", "address": "Điểm trung chuyển Cầu Giấy, Hà Nội", "lat": 21.0294, "lng": 105.8022 },
+    { "stop_id": "stop_kim_ma", "name": "Kim Mã", "address": "Phố Kim Mã, Ba Đình, Hà Nội", "lat": 21.0315, "lng": 105.8224 },
+    { "stop_id": "stop_ga_hn", "name": "Ga Hà Nội", "address": "120 Lê Duẩn, Hoàn Kiếm, Hà Nội", "lat": 21.0244, "lng": 105.8410 },
+    { "stop_id": "stop_cong_vien_tn", "name": "Công viên Thống Nhất", "address": "Đường Lê Duẩn, Hai Bà Trưng, Hà Nội", "lat": 21.0156, "lng": 105.8417 },
+    { "stop_id": "stop_bach_mai", "name": "Bệnh viện Bạch Mai", "address": "78 Giải Phóng, Đống Đa, Hà Nội", "lat": 21.0022, "lng": 105.8414 },
+    { "stop_id": "stop_giap_bat", "name": "Giáp Bát", "address": "Bến xe Giáp Bát, Giải Phóng, Hoàng Mai", "lat": 20.9803, "lng": 105.8414 },
+    { "stop_id": "stop_tan_lap", "name": "Tân Lập", "address": "Tân Lập, Đan Phượng, Hà Nội", "lat": 21.0846, "lng": 105.7024 },
+    { "stop_id": "stop_ho_tung_mau", "name": "Hồ Tùng Mậu", "address": "Đường Hồ Tùng Mậu, Cầu Giấy, Hà Nội", "lat": 21.0372, "lng": 105.7740 },
+    { "stop_id": "stop_bigc_tl", "name": "Big C Thăng Long", "address": "222 Trần Duy Hưng, Cầu Giấy, Hà Nội", "lat": 21.0073, "lng": 105.7924 },
+    { "stop_id": "stop_khuat_duy_tien", "name": "Khuất Duy Tiến", "address": "Ngã tư Khuất Duy Tiến, Thanh Xuân, Hà Nội", "lat": 20.9964, "lng": 105.8017 },
+    { "stop_id": "stop_linh_dam", "name": "KĐT Linh Đàm", "address": "Đường Giải Phóng - Linh Đàm, Hoàng Mai", "lat": 20.9688, "lng": 105.8286 },
+    { "stop_id": "stop_truong_chinh", "name": "Ngã tư Vọng", "address": "Đường Trường Chinh - Giải Phóng, Đống Đa", "lat": 20.9994, "lng": 105.8396 },
+    { "stop_id": "stop_nga_tu_so", "name": "Ngã Tư Sở", "address": "Đường Nguyễn Trãi, Thanh Xuân, Hà Nội", "lat": 21.0036, "lng": 105.8201 },
+    { "stop_id": "stop_dh_khxh", "name": "ĐH Khoa học Tự nhiên", "address": "334 Nguyễn Trãi, Thanh Xuân, Hà Nội", "lat": 20.9953, "lng": 105.8087 },
+    { "stop_id": "stop_ha_dong", "name": "Bưu điện Hà Đông", "address": "Đường Quang Trung, Hà Đông, Hà Nội", "lat": 20.9718, "lng": 105.7782 },
+    { "stop_id": "stop_van_khe", "name": "KĐT Văn Khê", "address": "Đường Quang Trung, Hà Đông, Hà Nội", "lat": 20.9628, "lng": 105.7644 },
+    { "stop_id": "stop_ba_la", "name": "Ngã ba Ba La", "address": "Quốc lộ 6, Hà Đông, Hà Nội", "lat": 20.9554, "lng": 105.7568 },
+    { "stop_id": "stop_yen_nghia", "name": "Yên Nghĩa", "address": "Bến xe Yên Nghĩa, Quốc lộ 6, Hà Đông", "lat": 20.9502, "lng": 105.7443 },
+    { "stop_id": "stop_nam_thang_long", "name": "Nam Thăng Long", "address": "Đường Phạm Văn Đồng, Bắc Từ Liêm, Hà Nội", "lat": 21.0765, "lng": 105.7869 },
+    { "stop_id": "stop_hoang_quoc_viet", "name": "Hoàng Quốc Việt", "address": "Ngã tư Hoàng Quốc Việt - Phạm Văn Đồng", "lat": 21.0468, "lng": 105.7885 },
+    { "stop_id": "stop_me_tri", "name": "Mễ Trì", "address": "Tòa nhà Keangnam, Phạm Hùng, Nam Từ Liêm", "lat": 21.0168, "lng": 105.7839 },
+    { "stop_id": "stop_thien_duong_bs", "name": "Thiên đường Bảo Sơn", "address": "Đại lộ Thăng Long, Hoài Đức, Hà Nội", "lat": 21.0005, "lng": 105.7346 },
+    { "stop_id": "stop_an_khanh", "name": "An Khánh", "address": "KĐT An Khánh, Hoài Đức, Hà Nội", "lat": 20.9964, "lng": 105.7172 },
+    { "stop_id": "stop_chuc_son", "name": "Thị trấn Chúc Sơn", "address": "Quốc lộ 6, Chương Mỹ, Hà Nội", "lat": 20.9231, "lng": 105.7024 },
+    { "stop_id": "stop_phu_nghia", "name": "KCN Phú Nghĩa", "address": "Quốc lộ 6, Phú Nghĩa, Chương Mỹ, Hà Nội", "lat": 20.8965, "lng": 105.6625 },
+    { "stop_id": "stop_gia_lam", "name": "Bến xe Gia Lâm", "address": "Đường Ngô Gia Khảm, Long Biên, Hà Nội", "lat": 21.0493, "lng": 105.8797 },
+    { "stop_id": "stop_long_bien", "name": "Long Biên", "address": "Điểm trung chuyển Long Biên, Ba Đình, Hà Nội", "lat": 21.0402, "lng": 105.8501 },
+    { "stop_id": "stop_ho_guom", "name": "Hồ Gươm", "address": "Phố Đinh Tiên Hoàng, Hoàn Kiếm, Hà Nội", "lat": 21.0288, "lng": 105.8525 },
+    { "stop_id": "stop_ton_duc_thang", "name": "Tôn Đức Thắng", "address": "Phố Tôn Đức Thắng, Đống Đa, Hà Nội", "lat": 21.0218, "lng": 105.8325 },
+    { "stop_id": "stop_nguyen_thai_hoc", "name": "Nguyễn Thái Học", "address": "Phố Nguyễn Thái Học, Ba Đình, Hà Nội", "lat": 21.0310, "lng": 105.8364 },
+    { "stop_id": "stop_tthc_gia_lam", "name": "TTHC Gia Lâm", "address": "Trung tâm Hành chính Gia Lâm, Trâu Quỳ", "lat": 21.0218, "lng": 105.9367 }
+  ],
+  "route_stops": [
+    { "id": "rs_32_0_1", "route_id": "route_32", "direction_id": 0, "stop_id": "stop_nhon", "stop_sequence": 1, "est_minutes_from_start": 0, "est_km_from_start": 0.0 },
+    { "id": "rs_32_0_2", "route_id": "route_32", "direction_id": 0, "stop_id": "stop_cau_dien", "stop_sequence": 2, "est_minutes_from_start": 10, "est_km_from_start": 3.8 },
+    { "id": "rs_32_0_3", "route_id": "route_32", "direction_id": 0, "stop_id": "stop_my_dinh", "stop_sequence": 3, "est_minutes_from_start": 18, "est_km_from_start": 7.0 },
+    { "id": "rs_32_0_4", "route_id": "route_32", "direction_id": 0, "stop_id": "stop_xuan_thuy", "stop_sequence": 4, "est_minutes_from_start": 23, "est_km_from_start": 8.6 },
+    { "id": "rs_32_0_5", "route_id": "route_32", "direction_id": 0, "stop_id": "stop_cau_giay", "stop_sequence": 5, "est_minutes_from_start": 30, "est_km_from_start": 11.0 },
+    { "id": "rs_32_0_6", "route_id": "route_32", "direction_id": 0, "stop_id": "stop_kim_ma", "stop_sequence": 6, "est_minutes_from_start": 36, "est_km_from_start": 13.2 },
+    { "id": "rs_32_0_7", "route_id": "route_32", "direction_id": 0, "stop_id": "stop_ga_hn", "stop_sequence": 7, "est_minutes_from_start": 44, "est_km_from_start": 15.8 },
+    { "id": "rs_32_0_8", "route_id": "route_32", "direction_id": 0, "stop_id": "stop_cong_vien_tn", "stop_sequence": 8, "est_minutes_from_start": 48, "est_km_from_start": 16.9 },
+    { "id": "rs_32_0_9", "route_id": "route_32", "direction_id": 0, "stop_id": "stop_bach_mai", "stop_sequence": 9, "est_minutes_from_start": 53, "est_km_from_start": 18.5 },
+    { "id": "rs_32_0_10", "route_id": "route_32", "direction_id": 0, "stop_id": "stop_giap_bat", "stop_sequence": 10, "est_minutes_from_start": 60, "est_km_from_start": 21.0 },
+
+    { "id": "rs_32_1_1", "route_id": "route_32", "direction_id": 1, "stop_id": "stop_giap_bat", "stop_sequence": 1, "est_minutes_from_start": 0, "est_km_from_start": 0.0 },
+    { "id": "rs_32_1_2", "route_id": "route_32", "direction_id": 1, "stop_id": "stop_bach_mai", "stop_sequence": 2, "est_minutes_from_start": 7, "est_km_from_start": 2.5 },
+    { "id": "rs_32_1_3", "route_id": "route_32", "direction_id": 1, "stop_id": "stop_cong_vien_tn", "stop_sequence": 3, "est_minutes_from_start": 12, "est_km_from_start": 4.1 },
+    { "id": "rs_32_1_4", "route_id": "route_32", "direction_id": 1, "stop_id": "stop_ga_hn", "stop_sequence": 4, "est_minutes_from_start": 16, "est_km_from_start": 5.2 },
+    { "id": "rs_32_1_5", "route_id": "route_32", "direction_id": 1, "stop_id": "stop_kim_ma", "stop_sequence": 5, "est_minutes_from_start": 24, "est_km_from_start": 7.8 },
+    { "id": "rs_32_1_6", "route_id": "route_32", "direction_id": 1, "stop_id": "stop_cau_giay", "stop_sequence": 6, "est_minutes_from_start": 30, "est_km_from_start": 10.0 },
+    { "id": "rs_32_1_7", "route_id": "route_32", "direction_id": 1, "stop_id": "stop_xuan_thuy", "stop_sequence": 7, "est_minutes_from_start": 37, "est_km_from_start": 12.4 },
+    { "id": "rs_32_1_8", "route_id": "route_32", "direction_id": 1, "stop_id": "stop_my_dinh", "stop_sequence": 8, "est_minutes_from_start": 42, "est_km_from_start": 14.0 },
+    { "id": "rs_32_1_9", "route_id": "route_32", "direction_id": 1, "stop_id": "stop_cau_dien", "stop_sequence": 9, "est_minutes_from_start": 50, "est_km_from_start": 17.2 },
+    { "id": "rs_32_1_10", "route_id": "route_32", "direction_id": 1, "stop_id": "stop_nhon", "stop_sequence": 10, "est_minutes_from_start": 60, "est_km_from_start": 21.0 },
+
+    { "id": "rs_29_0_1", "route_id": "route_29", "direction_id": 0, "stop_id": "stop_giap_bat", "stop_sequence": 1, "est_minutes_from_start": 0, "est_km_from_start": 0.0 },
+    { "id": "rs_29_0_2", "route_id": "route_29", "direction_id": 0, "stop_id": "stop_linh_dam", "stop_sequence": 2, "est_minutes_from_start": 10, "est_km_from_start": 3.2 },
+    { "id": "rs_29_0_3", "route_id": "route_29", "direction_id": 0, "stop_id": "stop_khuat_duy_tien", "stop_sequence": 3, "est_minutes_from_start": 20, "est_km_from_start": 7.4 },
+    { "id": "rs_29_0_4", "route_id": "route_29", "direction_id": 0, "stop_id": "stop_bigc_tl", "stop_sequence": 4, "est_minutes_from_start": 26, "est_km_from_start": 9.2 },
+    { "id": "rs_29_0_5", "route_id": "route_29", "direction_id": 0, "stop_id": "stop_my_dinh", "stop_sequence": 5, "est_minutes_from_start": 34, "est_km_from_start": 12.1 },
+    { "id": "rs_29_0_6", "route_id": "route_29", "direction_id": 0, "stop_id": "stop_ho_tung_mau", "stop_sequence": 6, "est_minutes_from_start": 41, "est_km_from_start": 14.5 },
+    { "id": "rs_29_0_7", "route_id": "route_29", "direction_id": 0, "stop_id": "stop_cau_dien", "stop_sequence": 7, "est_minutes_from_start": 47, "est_km_from_start": 16.4 },
+    { "id": "rs_29_0_8", "route_id": "route_29", "direction_id": 0, "stop_id": "stop_nhon", "stop_sequence": 8, "est_minutes_from_start": 56, "est_km_from_start": 19.6 },
+    { "id": "rs_29_0_9", "route_id": "route_29", "direction_id": 0, "stop_id": "stop_tan_lap", "stop_sequence": 9, "est_minutes_from_start": 72, "est_km_from_start": 25.5 },
+
+    { "id": "rs_29_1_1", "route_id": "route_29", "direction_id": 1, "stop_id": "stop_tan_lap", "stop_sequence": 1, "est_minutes_from_start": 0, "est_km_from_start": 0.0 },
+    { "id": "rs_29_1_2", "route_id": "route_29", "direction_id": 1, "stop_id": "stop_nhon", "stop_sequence": 2, "est_minutes_from_start": 16, "est_km_from_start": 5.9 },
+    { "id": "rs_29_1_3", "route_id": "route_29", "direction_id": 1, "stop_id": "stop_cau_dien", "stop_sequence": 3, "est_minutes_from_start": 25, "est_km_from_start": 9.1 },
+    { "id": "rs_29_1_4", "route_id": "route_29", "direction_id": 1, "stop_id": "stop_ho_tung_mau", "stop_sequence": 4, "est_minutes_from_start": 31, "est_km_from_start": 11.0 },
+    { "id": "rs_29_1_5", "route_id": "route_29", "direction_id": 1, "stop_id": "stop_my_dinh", "stop_sequence": 5, "est_minutes_from_start": 38, "est_km_from_start": 13.4 },
+    { "id": "rs_29_1_6", "route_id": "route_29", "direction_id": 1, "stop_id": "stop_bigc_tl", "stop_sequence": 6, "est_minutes_from_start": 46, "est_km_from_start": 16.3 },
+    { "id": "rs_29_1_7", "route_id": "route_29", "direction_id": 1, "stop_id": "stop_khuat_duy_tien", "stop_sequence": 7, "est_minutes_from_start": 52, "est_km_from_start": 18.1 },
+    { "id": "rs_29_1_8", "route_id": "route_29", "direction_id": 1, "stop_id": "stop_linh_dam", "stop_sequence": 8, "est_minutes_from_start": 62, "est_km_from_start": 22.3 },
+    { "id": "rs_29_1_9", "route_id": "route_29", "direction_id": 1, "stop_id": "stop_giap_bat", "stop_sequence": 9, "est_minutes_from_start": 72, "est_km_from_start": 25.5 },
+
+    { "id": "rs_21_0_1", "route_id": "route_21", "direction_id": 0, "stop_id": "stop_giap_bat", "stop_sequence": 1, "est_minutes_from_start": 0, "est_km_from_start": 0.0 },
+    { "id": "rs_21_0_2", "route_id": "route_21", "direction_id": 0, "stop_id": "stop_bach_mai", "stop_sequence": 2, "est_minutes_from_start": 7, "est_km_from_start": 2.5 },
+    { "id": "rs_21_0_3", "route_id": "route_21", "direction_id": 0, "stop_id": "stop_truong_chinh", "stop_sequence": 3, "est_minutes_from_start": 11, "est_km_from_start": 3.6 },
+    { "id": "rs_21_0_4", "route_id": "route_21", "direction_id": 0, "stop_id": "stop_nga_tu_so", "stop_sequence": 4, "est_minutes_from_start": 18, "est_km_from_start": 5.8 },
+    { "id": "rs_21_0_5", "route_id": "route_21", "direction_id": 0, "stop_id": "stop_dh_khxh", "stop_sequence": 5, "est_minutes_from_start": 23, "est_km_from_start": 7.4 },
+    { "id": "rs_21_0_6", "route_id": "route_21", "direction_id": 0, "stop_id": "stop_ha_dong", "stop_sequence": 6, "est_minutes_from_start": 33, "est_km_from_start": 11.2 },
+    { "id": "rs_21_0_7", "route_id": "route_21", "direction_id": 0, "stop_id": "stop_van_khe", "stop_sequence": 7, "est_minutes_from_start": 39, "est_km_from_start": 13.2 },
+    { "id": "rs_21_0_8", "route_id": "route_21", "direction_id": 0, "stop_id": "stop_ba_la", "stop_sequence": 8, "est_minutes_from_start": 44, "est_km_from_start": 14.8 },
+    { "id": "rs_21_0_9", "route_id": "route_21", "direction_id": 0, "stop_id": "stop_yen_nghia", "stop_sequence": 9, "est_minutes_from_start": 50, "est_km_from_start": 16.8 },
+
+    { "id": "rs_21_1_1", "route_id": "route_21", "direction_id": 1, "stop_id": "stop_yen_nghia", "stop_sequence": 1, "est_minutes_from_start": 0, "est_km_from_start": 0.0 },
+    { "id": "rs_21_1_2", "route_id": "route_21", "direction_id": 1, "stop_id": "stop_ba_la", "stop_sequence": 2, "est_minutes_from_start": 6, "est_km_from_start": 2.0 },
+    { "id": "rs_21_1_3", "route_id": "route_21", "direction_id": 1, "stop_id": "stop_van_khe", "stop_sequence": 3, "est_minutes_from_start": 11, "est_km_from_start": 3.6 },
+    { "id": "rs_21_1_4", "route_id": "route_21", "direction_id": 1, "stop_id": "stop_ha_dong", "stop_sequence": 4, "est_minutes_from_start": 17, "est_km_from_start": 5.6 },
+    { "id": "rs_21_1_5", "route_id": "route_21", "direction_id": 1, "stop_id": "stop_dh_khxh", "stop_sequence": 5, "est_minutes_from_start": 27, "est_km_from_start": 9.4 },
+    { "id": "rs_21_1_6", "route_id": "route_21", "direction_id": 1, "stop_id": "stop_nga_tu_so", "stop_sequence": 6, "est_minutes_from_start": 32, "est_km_from_start": 11.0 },
+    { "id": "rs_21_1_7", "route_id": "route_21", "direction_id": 1, "stop_id": "stop_truong_chinh", "stop_sequence": 7, "est_minutes_from_start": 39, "est_km_from_start": 13.2 },
+    { "id": "rs_21_1_8", "route_id": "route_21", "direction_id": 1, "stop_id": "stop_bach_mai", "stop_sequence": 8, "est_minutes_from_start": 43, "est_km_from_start": 14.3 },
+    { "id": "rs_21_1_9", "route_id": "route_21", "direction_id": 1, "stop_id": "stop_giap_bat", "stop_sequence": 9, "est_minutes_from_start": 50, "est_km_from_start": 16.8 },
+
+    { "id": "rs_57_0_1", "route_id": "route_57", "direction_id": 0, "stop_id": "stop_nam_thang_long", "stop_sequence": 1, "est_minutes_from_start": 0, "est_km_from_start": 0.0 },
+    { "id": "rs_57_0_2", "route_id": "route_57", "direction_id": 0, "stop_id": "stop_hoang_quoc_viet", "stop_sequence": 2, "est_minutes_from_start": 12, "est_km_from_start": 3.8 },
+    { "id": "rs_57_0_3", "route_id": "route_57", "direction_id": 0, "stop_id": "stop_my_dinh", "stop_sequence": 3, "est_minutes_from_start": 20, "est_km_from_start": 6.5 },
+    { "id": "rs_57_0_4", "route_id": "route_57", "direction_id": 0, "stop_id": "stop_me_tri", "stop_sequence": 4, "est_minutes_from_start": 26, "est_km_from_start": 8.2 },
+    { "id": "rs_57_0_5", "route_id": "route_57", "direction_id": 0, "stop_id": "stop_thien_duong_bs", "stop_sequence": 5, "est_minutes_from_start": 38, "est_km_from_start": 13.8 },
+    { "id": "rs_57_0_6", "route_id": "route_57", "direction_id": 0, "stop_id": "stop_an_khanh", "stop_sequence": 6, "est_minutes_from_start": 44, "est_km_from_start": 16.0 },
+    { "id": "rs_57_0_7", "route_id": "route_57", "direction_id": 0, "stop_id": "stop_yen_nghia", "stop_sequence": 7, "est_minutes_from_start": 54, "est_km_from_start": 20.5 },
+    { "id": "rs_57_0_8", "route_id": "route_57", "direction_id": 0, "stop_id": "stop_chuc_son", "stop_sequence": 8, "est_minutes_from_start": 66, "est_km_from_start": 26.0 },
+    { "id": "rs_57_0_9", "route_id": "route_57", "direction_id": 0, "stop_id": "stop_phu_nghia", "stop_sequence": 9, "est_minutes_from_start": 78, "est_km_from_start": 32.0 },
+
+    { "id": "rs_57_1_1", "route_id": "route_57", "direction_id": 1, "stop_id": "stop_phu_nghia", "stop_sequence": 1, "est_minutes_from_start": 0, "est_km_from_start": 0.0 },
+    { "id": "rs_57_1_2", "route_id": "route_57", "direction_id": 1, "stop_id": "stop_chuc_son", "stop_sequence": 2, "est_minutes_from_start": 12, "est_km_from_start": 6.0 },
+    { "id": "rs_57_1_3", "route_id": "route_57", "direction_id": 1, "stop_id": "stop_yen_nghia", "stop_sequence": 3, "est_minutes_from_start": 24, "est_km_from_start": 11.5 },
+    { "id": "rs_57_1_4", "route_id": "route_57", "direction_id": 1, "stop_id": "stop_an_khanh", "stop_sequence": 4, "est_minutes_from_start": 34, "est_km_from_start": 16.0 },
+    { "id": "rs_57_1_5", "route_id": "route_57", "direction_id": 1, "stop_id": "stop_thien_duong_bs", "stop_sequence": 5, "est_minutes_from_start": 40, "est_km_from_start": 18.2 },
+    { "id": "rs_57_1_6", "route_id": "route_57", "direction_id": 1, "stop_id": "stop_me_tri", "stop_sequence": 6, "est_minutes_from_start": 52, "est_km_from_start": 23.8 },
+    { "id": "rs_57_1_7", "route_id": "route_57", "direction_id": 1, "stop_id": "stop_my_dinh", "stop_sequence": 7, "est_minutes_from_start": 58, "est_km_from_start": 25.5 },
+    { "id": "rs_57_1_8", "route_id": "route_57", "direction_id": 1, "stop_id": "stop_hoang_quoc_viet", "stop_sequence": 8, "est_minutes_from_start": 66, "est_km_from_start": 28.2 },
+    { "id": "rs_57_1_9", "route_id": "route_57", "direction_id": 1, "stop_id": "stop_nam_thang_long", "stop_sequence": 9, "est_minutes_from_start": 78, "est_km_from_start": 32.0 },
+
+    { "id": "rs_01_0_1", "route_id": "route_01", "direction_id": 0, "stop_id": "stop_gia_lam", "stop_sequence": 1, "est_minutes_from_start": 0, "est_km_from_start": 0.0 },
+    { "id": "rs_01_0_2", "route_id": "route_01", "direction_id": 0, "stop_id": "stop_long_bien", "stop_sequence": 2, "est_minutes_from_start": 10, "est_km_from_start": 3.6 },
+    { "id": "rs_01_0_3", "route_id": "route_01", "direction_id": 0, "stop_id": "stop_ho_guom", "stop_sequence": 3, "est_minutes_from_start": 17, "est_km_from_start": 5.3 },
+    { "id": "rs_01_0_4", "route_id": "route_01", "direction_id": 0, "stop_id": "stop_ga_hn", "stop_sequence": 4, "est_minutes_from_start": 24, "est_km_from_start": 7.1 },
+    { "id": "rs_01_0_5", "route_id": "route_01", "direction_id": 0, "stop_id": "stop_ton_duc_thang", "stop_sequence": 5, "est_minutes_from_start": 30, "est_km_from_start": 8.8 },
+    { "id": "rs_01_0_6", "route_id": "route_01", "direction_id": 0, "stop_id": "stop_nga_tu_so", "stop_sequence": 6, "est_minutes_from_start": 38, "est_km_from_start": 11.5 },
+    { "id": "rs_01_0_7", "route_id": "route_01", "direction_id": 0, "stop_id": "stop_ha_dong", "stop_sequence": 7, "est_minutes_from_start": 50, "est_km_from_start": 16.8 },
+    { "id": "rs_01_0_8", "route_id": "route_01", "direction_id": 0, "stop_id": "stop_ba_la", "stop_sequence": 8, "est_minutes_from_start": 58, "est_km_from_start": 20.1 },
+    { "id": "rs_01_0_9", "route_id": "route_01", "direction_id": 0, "stop_id": "stop_yen_nghia", "stop_sequence": 9, "est_minutes_from_start": 65, "est_km_from_start": 22.2 },
+
+    { "id": "rs_01_1_1", "route_id": "route_01", "direction_id": 1, "stop_id": "stop_yen_nghia", "stop_sequence": 1, "est_minutes_from_start": 0, "est_km_from_start": 0.0 },
+    { "id": "rs_01_1_2", "route_id": "route_01", "direction_id": 1, "stop_id": "stop_ba_la", "stop_sequence": 2, "est_minutes_from_start": 7, "est_km_from_start": 2.1 },
+    { "id": "rs_01_1_3", "route_id": "route_01", "direction_id": 1, "stop_id": "stop_ha_dong", "stop_sequence": 3, "est_minutes_from_start": 15, "est_km_from_start": 5.4 },
+    { "id": "rs_01_1_4", "route_id": "route_01", "direction_id": 1, "stop_id": "stop_nga_tu_so", "stop_sequence": 4, "est_minutes_from_start": 27, "est_km_from_start": 10.7 },
+    { "id": "rs_01_1_5", "route_id": "route_01", "direction_id": 1, "stop_id": "stop_ton_duc_thang", "stop_sequence": 5, "est_minutes_from_start": 35, "est_km_from_start": 13.4 },
+    { "id": "rs_01_1_6", "route_id": "route_01", "direction_id": 1, "stop_id": "stop_ga_hn", "stop_sequence": 6, "est_minutes_from_start": 41, "est_km_from_start": 15.1 },
+    { "id": "rs_01_1_7", "route_id": "route_01", "direction_id": 1, "stop_id": "stop_ho_guom", "stop_sequence": 7, "est_minutes_from_start": 48, "est_km_from_start": 16.9 },
+    { "id": "rs_01_1_8", "route_id": "route_01", "direction_id": 1, "stop_id": "stop_long_bien", "stop_sequence": 8, "est_minutes_from_start": 55, "est_km_from_start": 18.6 },
+    { "id": "rs_01_1_9", "route_id": "route_01", "direction_id": 1, "stop_id": "stop_gia_lam", "stop_sequence": 9, "est_minutes_from_start": 65, "est_km_from_start": 22.2 },
+
+    { "id": "rs_34_0_1", "route_id": "route_34", "direction_id": 0, "stop_id": "stop_my_dinh", "stop_sequence": 1, "est_minutes_from_start": 0, "est_km_from_start": 0.0 },
+    { "id": "rs_34_0_2", "route_id": "route_34", "direction_id": 0, "stop_id": "stop_xuan_thuy", "stop_sequence": 2, "est_minutes_from_start": 7, "est_km_from_start": 2.0 },
+    { "id": "rs_34_0_3", "route_id": "route_34", "direction_id": 0, "stop_id": "stop_cau_giay", "stop_sequence": 3, "est_minutes_from_start": 14, "est_km_from_start": 4.4 },
+    { "id": "rs_34_0_4", "route_id": "route_34", "direction_id": 0, "stop_id": "stop_kim_ma", "stop_sequence": 4, "est_minutes_from_start": 20, "est_km_from_start": 6.6 },
+    { "id": "rs_34_0_5", "route_id": "route_34", "direction_id": 0, "stop_id": "stop_nguyen_thai_hoc", "stop_sequence": 5, "est_minutes_from_start": 26, "est_km_from_start": 8.3 },
+    { "id": "rs_34_0_6", "route_id": "route_34", "direction_id": 0, "stop_id": "stop_long_bien", "stop_sequence": 6, "est_minutes_from_start": 34, "est_km_from_start": 10.8 },
+    { "id": "rs_34_0_7", "route_id": "route_34", "direction_id": 0, "stop_id": "stop_gia_lam", "stop_sequence": 7, "est_minutes_from_start": 43, "est_km_from_start": 14.5 },
+    { "id": "rs_34_0_8", "route_id": "route_34", "direction_id": 0, "stop_id": "stop_tthc_gia_lam", "stop_sequence": 8, "est_minutes_from_start": 56, "est_km_from_start": 21.2 },
+
+    { "id": "rs_34_1_1", "route_id": "route_34", "direction_id": 1, "stop_id": "stop_tthc_gia_lam", "stop_sequence": 1, "est_minutes_from_start": 0, "est_km_from_start": 0.0 },
+    { "id": "rs_34_1_2", "route_id": "route_34", "direction_id": 1, "stop_id": "stop_gia_lam", "stop_sequence": 2, "est_minutes_from_start": 13, "est_km_from_start": 6.7 },
+    { "id": "rs_34_1_3", "route_id": "route_34", "direction_id": 1, "stop_id": "stop_long_bien", "stop_sequence": 3, "est_minutes_from_start": 22, "est_km_from_start": 10.4 },
+    { "id": "rs_34_1_4", "route_id": "route_34", "direction_id": 1, "stop_id": "stop_nguyen_thai_hoc", "stop_sequence": 4, "est_minutes_from_start": 30, "est_km_from_start": 12.9 },
+    { "id": "rs_34_1_5", "route_id": "route_34", "direction_id": 1, "stop_id": "stop_kim_ma", "stop_sequence": 5, "est_minutes_from_start": 36, "est_km_from_start": 14.6 },
+    { "id": "rs_34_1_6", "route_id": "route_34", "direction_id": 1, "stop_id": "stop_cau_giay", "stop_sequence": 6, "est_minutes_from_start": 42, "est_km_from_start": 16.8 },
+    { "id": "rs_34_1_7", "route_id": "route_34", "direction_id": 1, "stop_id": "stop_xuan_thuy", "stop_sequence": 7, "est_minutes_from_start": 49, "est_km_from_start": 19.2 },
+    { "id": "rs_34_1_8", "route_id": "route_34", "direction_id": 1, "stop_id": "stop_my_dinh", "stop_sequence": 8, "est_minutes_from_start": 56, "est_km_from_start": 21.2 }
+  ],
+  "route_polylines": [
+    {
+      "id": "poly_32_0",
+      "route_id": "route_32",
+      "direction_id": 0,
+      "points": [
+        [21.0537, 105.7351], [21.0504, 105.7445], [21.0472, 105.7528], [21.0442, 105.7615],
+        [21.0389, 105.7712], [21.0365, 105.7779], [21.0285, 105.7783], [21.0358, 105.7782],
+        [21.0367, 105.7827], [21.0365, 105.7918], [21.0324, 105.7981], [21.0294, 105.8022],
+        [21.0297, 105.8105], [21.0309, 105.8172], [21.0315, 105.8224], [21.0318, 105.8304],
+        [21.0295, 105.8398], [21.0244, 105.8410], [21.0156, 105.8417], [21.0086, 105.8415],
+        [21.0022, 105.8414], [20.9921, 105.8414], [20.9803, 105.8414]
+      ]
+    },
+    {
+      "id": "poly_32_1",
+      "route_id": "route_32",
+      "direction_id": 1,
+      "points": [
+        [20.9803, 105.8414], [20.9921, 105.8414], [21.0022, 105.8414], [21.0086, 105.8415],
+        [21.0156, 105.8417], [21.0244, 105.8410], [21.0295, 105.8398], [21.0318, 105.8304],
+        [21.0315, 105.8224], [21.0309, 105.8172], [21.0297, 105.8105], [21.0294, 105.8022],
+        [21.0324, 105.7981], [21.0365, 105.7918], [21.0367, 105.7827], [21.0358, 105.7782],
+        [21.0285, 105.7783], [21.0365, 105.7779], [21.0389, 105.7712], [21.0442, 105.7615],
+        [21.0472, 105.7528], [21.0504, 105.7445], [21.0537, 105.7351]
+      ]
+    },
+    {
+      "id": "poly_29_0",
+      "route_id": "route_29",
+      "direction_id": 0,
+      "points": [
+        [20.9803, 105.8414], [20.9735, 105.8398], [20.9688, 105.8286], [20.9742, 105.8185],
+        [20.9854, 105.8095], [20.9964, 105.8017], [21.0073, 105.7924], [21.0169, 105.7838],
+        [21.0285, 105.7783], [21.0365, 105.7780], [21.0372, 105.7740], [21.0410, 105.7681],
+        [21.0442, 105.7615], [21.0492, 105.7478], [21.0537, 105.7351], [21.0642, 105.7218],
+        [21.0748, 105.7109], [21.0846, 105.7024]
+      ]
+    },
+    {
+      "id": "poly_29_1",
+      "route_id": "route_29",
+      "direction_id": 1,
+      "points": [
+        [21.0846, 105.7024], [21.0748, 105.7109], [21.0642, 105.7218], [21.0537, 105.7351],
+        [21.0492, 105.7478], [21.0442, 105.7615], [21.0410, 105.7681], [21.0372, 105.7740],
+        [21.0365, 105.7780], [21.0285, 105.7783], [21.0169, 105.7838], [21.0073, 105.7924],
+        [20.9964, 105.8017], [20.9854, 105.8095], [20.9742, 105.8185], [20.9688, 105.8286],
+        [20.9735, 105.8398], [20.9803, 105.8414]
+      ]
+    },
+    {
+      "id": "poly_21_0",
+      "route_id": "route_21",
+      "direction_id": 0,
+      "points": [
+        [20.9803, 105.8414], [20.9912, 105.8414], [21.0022, 105.8414], [20.9994, 105.8396],
+        [21.0012, 105.8295], [21.0036, 105.8201], [20.9991, 105.8141], [20.9953, 105.8087],
+        [20.9846, 105.7945], [20.9718, 105.7782], [20.9669, 105.7709], [20.9628, 105.7644],
+        [20.9554, 105.7568], [20.9525, 105.7501], [20.9502, 105.7443]
+      ]
+    },
+    {
+      "id": "poly_21_1",
+      "route_id": "route_21",
+      "direction_id": 1,
+      "points": [
+        [20.9502, 105.7443], [20.9525, 105.7501], [20.9554, 105.7568], [20.9628, 105.7644],
+        [20.9669, 105.7709], [20.9718, 105.7782], [20.9846, 105.7945], [20.9953, 105.8087],
+        [20.9991, 105.8141], [21.0036, 105.8201], [21.0012, 105.8295], [20.9994, 105.8396],
+        [21.0022, 105.8414], [20.9912, 105.8414], [20.9803, 105.8414]
+      ]
+    },
+    {
+      "id": "poly_57_0",
+      "route_id": "route_57",
+      "direction_id": 0,
+      "points": [
+        [21.0765, 105.7869], [21.0612, 105.7880], [21.0468, 105.7885], [21.0365, 105.7782],
+        [21.0285, 105.7783], [21.0168, 105.7839], [21.0068, 105.7745], [21.0024, 105.7532],
+        [21.0005, 105.7346], [20.9964, 105.7172], [20.9742, 105.7295], [20.9502, 105.7443],
+        [20.9371, 105.7235], [20.9231, 105.7024], [20.9098, 105.6820], [20.8965, 105.6625]
+      ]
+    },
+    {
+      "id": "poly_57_1",
+      "route_id": "route_57",
+      "direction_id": 1,
+      "points": [
+        [20.8965, 105.6625], [20.9098, 105.6820], [20.9231, 105.7024], [20.9371, 105.7235],
+        [20.9502, 105.7443], [20.9742, 105.7295], [20.9964, 105.7172], [21.0005, 105.7346],
+        [21.0024, 105.7532], [21.0068, 105.7745], [21.0168, 105.7839], [21.0285, 105.7783],
+        [21.0365, 105.7782], [21.0468, 105.7885], [21.0612, 105.7880], [21.0765, 105.7869]
+      ]
+    },
+    {
+      "id": "poly_01_0",
+      "route_id": "route_01",
+      "direction_id": 0,
+      "points": [
+        [21.0493, 105.8797], [21.0451, 105.8721], [21.0385, 105.8620], [21.0402, 105.8501],
+        [21.0342, 105.8515], [21.0288, 105.8525], [21.0265, 105.8468], [21.0244, 105.8410],
+        [21.0218, 105.8325], [21.0128, 105.8261], [21.0036, 105.8201], [20.9891, 105.8002],
+        [20.9718, 105.7782], [20.9628, 105.7644], [20.9554, 105.7568], [20.9502, 105.7443]
+      ]
+    },
+    {
+      "id": "poly_01_1",
+      "route_id": "route_01",
+      "direction_id": 1,
+      "points": [
+        [20.9502, 105.7443], [20.9554, 105.7568], [20.9628, 105.7644], [20.9718, 105.7782],
+        [20.9891, 105.8002], [21.0036, 105.8201], [21.0128, 105.8261], [21.0218, 105.8325],
+        [21.0244, 105.8410], [21.0265, 105.8468], [21.0288, 105.8525], [21.0342, 105.8515],
+        [21.0402, 105.8501], [21.0385, 105.8620], [21.0451, 105.8721], [21.0493, 105.8797]
+      ]
+    },
+    {
+      "id": "poly_34_0",
+      "route_id": "route_34",
+      "direction_id": 0,
+      "points": [
+        [21.0285, 105.7783], [21.0358, 105.7782], [21.0367, 105.7827], [21.0365, 105.7918],
+        [21.0294, 105.8022], [21.0308, 105.8142], [21.0315, 105.8224], [21.0310, 105.8364],
+        [21.0348, 105.8442], [21.0402, 105.8501], [21.0385, 105.8620], [21.0451, 105.8721],
+        [21.0493, 105.8797], [21.0398, 105.8975], [21.0302, 105.9182], [21.0218, 105.9367]
+      ]
+    },
+    {
+      "id": "poly_34_1",
+      "route_id": "route_34",
+      "direction_id": 1,
+      "points": [
+        [21.0218, 105.9367], [21.0302, 105.9182], [21.0398, 105.8975], [21.0493, 105.8797],
+        [21.0451, 105.8721], [21.0385, 105.8620], [21.0402, 105.8501], [21.0348, 105.8442],
+        [21.0310, 105.8364], [21.0315, 105.8224], [21.0308, 105.8142], [21.0294, 105.8022],
+        [21.0365, 105.7918], [21.0367, 105.7827], [21.0358, 105.7782], [21.0285, 105.7783]
+      ]
+    }
+  ],
+  "demo_user": {
+    "user_id": "user_demo_01",
+    "full_name": "Nguyễn Văn An",
+    "email_or_phone": "demo@hanoibus.vn",
+    "password_hash": "aGFub2lidXNfZGVtb19zYWx0:16af8423f5d02e88bc443aabd68d2b7ba2fdf7af06baa0843072ea6948297a6c"
+  },
+  "demo_card": {
+    "card_id": "card_demo_01",
+    "user_id": "user_demo_01",
+    "card_number": "HN-2026-0001",
+    "balance_vnd": 85000,
+    "status": "ACTIVE"
+  },
+  "demo_transactions": [
+    {
+      "tx_id": "tx_demo_init",
+      "card_id": "card_demo_01",
+      "type": "INIT",
+      "amount_vnd": 85000,
+      "status": "SUCCESS",
+      "description": "Khởi tạo thẻ giao thông HANOI"
+    }
+  ],
+  "demo_notifications": [
+    {
+      "notif_id": "notif_demo_01",
+      "user_id": "user_demo_01",
+      "category": "ARRIVING",
+      "title": "Sắp đến điểm xuống!",
+      "body": "Còn 1 trạm nữa (≈ 2 phút)",
+      "is_read": false
+    },
+    {
+      "notif_id": "notif_demo_02",
+      "user_id": "user_demo_01",
+      "category": "TRANSFER",
+      "title": "Gợi ý chuyển tuyến",
+      "body": "Tuyến 32 → Tuyến 21 · Cách 1 trạm",
+      "is_read": false
+    },
+    {
+      "notif_id": "notif_demo_03",
+      "user_id": "user_demo_01",
+      "category": "TRAFFIC",
+      "title": "Thông báo giao thông",
+      "body": "Tuyến 57 đang chậm 5 phút",
+      "is_read": false
+    }
+  ]
+}
