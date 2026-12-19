@@ -190,6 +190,36 @@ class SeedDataAndRouteFinderTest {
     }
 
     @Test
+    fun routeFinder_allSixRoutes_supportForwardAndReverseQueries() {
+        val seed = loadSeedFile()
+        val routes = seed.routes.map {
+            RouteEntity(it.routeId, it.code, it.name, it.fareVnd, it.operatingHours, it.frequencyMin, it.status)
+        }
+        val stops = seed.stops.map {
+            StopEntity(it.stopId, it.name, it.address, it.lat, it.lng)
+        }
+        val routeStops = seed.routeStops.map {
+            RouteStopEntity(it.id, it.routeId, it.directionId, it.stopId, it.stopSequence, it.estMinutesFromStart, it.estKmFromStart)
+        }
+
+        val finder = RouteFinder()
+        routes.forEach { route ->
+            listOf(0, 1).forEach { dir ->
+                val ordered = routeStops
+                    .filter { it.routeId == route.routeId && it.directionId == dir }
+                    .sortedBy { it.stopSequence }
+                val originId = ordered.first().stopId
+                val destId = ordered.last().stopId
+                val options = finder.findRoutes(originId, destId, routes, stops, routeStops)
+                assertTrue(
+                    "Expected direct route ${route.code} dir=$dir from $originId to $destId",
+                    options.any { it.isDirect && it.legs.first().route.routeId == route.routeId }
+                )
+            }
+        }
+    }
+
+    @Test
     fun vietnameseTextUtils_matchesWithAndWithoutAccents() {
         assertTrue(VietnameseTextUtils.matchesQuery("Nhổn", "nhon"))
         assertTrue(VietnameseTextUtils.matchesQuery("Mỹ Đình", "my dinh"))
